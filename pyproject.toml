@@ -1,4 +1,7 @@
 [project]
+
+[project.scripts]
+querypipe = "querypipe.cli:main"
 name = "querypipe"
 version = "0.1.0"
 description = "A single-binary CLI tool to stream JSON/CSV logs from stdin directly into local DuckDB and query them via SQL without writing boilerplate scripts."
